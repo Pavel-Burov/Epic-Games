@@ -1,0 +1,332 @@
+body {
+    position: relative; 
+    margin: 0;
+    font-family: "Inter", serif;
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('/assets/image/background2.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(2px);
+    z-index: -1;
+}
+
+header {
+    height: 87px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    margin-bottom: 80px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.header-logo {
+    height: 87px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 48px;
+}
+
+.header-buttons button {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 1);
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.header-inspect-button {
+    width: 150px;
+    height: 40px;
+    border: none;
+    color: rgba(55, 65, 81, 1);
+    font-size: 15px;
+    font-weight: 900;
+    background: rgba(254, 255, 4, 1);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.content-info {
+    width: 440px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.content-info img {
+    width: 380px;
+}
+
+.content-info span {
+    color: rgba(255, 255, 255, 1);
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+}
+
+.content-rulet {
+    display: flex;
+    gap: 32px;
+    margin: 15px 0;
+}
+
+.content-rulet-block-1{
+    height: 180px;
+    width: 180px;
+    background-image: url('/assets/image/skin1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: inset 0px 0px 10px 1px;
+}
+
+.content-rulet-block-2{
+    height: 180px;
+    width: 180px;
+    background-image: url('/assets/image/skin2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: inset 0px 0px 10px 1px;
+}
+
+.content-rulet-block-3{
+    height: 180px;
+    width: 180px;
+    background-image: url('/assets/image/skin3.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: inset 0px 0px 10px 1px;
+}
+
+.content-rulet-block-4{
+    height: 180px;
+    width: 180px;
+    background-image: url('/assets/image/skin4.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: inset 0px 0px 10px 1px;
+}
+
+.content-rulet-block-5{
+    height: 180px;
+    width: 180px;
+    background-image: url('/assets/image/skin5.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: inset 0px 0px 10px 1px,
+    0px 0px 100px 5px #ffff046c;
+    border: solid 5px #FEFF04;
+}
+
+.content-rulet-block-6{
+    height: 180px;
+    width: 180px;
+    background-image: url('/assets/image/skin6.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: inset 0px 0px 10px 1px;
+}
+
+.content-rulet-block-7{
+    height: 180px;
+    width: 180px;
+    background-image: url('/assets/image/skin7.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: inset 0px 0px 10px 1px;
+}
+
+.content-rulet-block-8{
+    height: 180px;
+    width: 180px;
+    background-image: url('/assets/image/skin8.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: inset 0px 0px 10px 1px;
+}
+
+.content-rulet-block-9{
+    height: 180px;
+    width: 180px;
+    background-image: url('/assets/image/skin2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: inset 0px 0px 10px 1px;
+}
+
+.prize-btn {
+    margin-top: 25px;
+    height: 45px;
+    width: 200px;
+    background: rgba(254, 255, 4, 1);
+    border: none;
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.mob-header-logo {
+    display: none;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.footer {
+    display: none;
+    background: #ffffff;
+    margin-top: 100%;
+    padding: 16px 20px;
+}
+
+.footer-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.footer img {
+    width: 33px;
+    height: 38px;
+}
+
+.social-netw {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.social-netw-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-info {
+    font-size: 14px;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    body {
+        box-shadow: inset 0px 0px 100px 10px;
+        overflow-y: auto;
+    }
+
+    .header-logo {
+        display: none;
+    }
+
+    .header-buttons {
+        display: none;
+    }
+
+    .header-inspect-button {
+        display: none;
+    }
+
+    header {
+        justify-content: center;
+        margin-bottom: 50px;
+    }
+
+    .mob-header-logo {
+        display: block;
+    }
+
+    .content-info {
+        width: 320px;
+    }
+
+    .content-info img {
+        width: 300px;
+    }
+
+    .content-info span {
+        
+    }
+
+    .content-rulet-block-1 {
+        display: none;
+    }
+    .content-rulet-block-2 {
+        display: none;
+    }
+    .content-rulet-block-3 {
+        display: none;
+    }
+    .content-rulet-block-7 {
+        display: none;
+    }
+    .content-rulet-block-8 {
+        display: none;
+    }
+    .content-rulet-block-9 {
+        display: none;
+    }
+
+
+    .content-rulet-block-4 {
+        width: 120px;
+        height: 120px;
+    }
+
+    .content-rulet-block-5 {
+        width: 120px;
+        height: 120px;
+        box-shadow: inset 0px 0px 10px 1px,
+        0px 0px 100px 5px #ffff046c;
+        border: solid 3px #FEFF04;
+    }
+
+    .content-rulet-block-6 {
+        width: 120px;
+        height: 120px;
+    }
+
+    .content-rulet {
+        margin: 20px 0;
+    }
+
+    .prize-btn {
+        height: 44px;
+        width: 148px;
+        font-size: 14px;
+        font-weight: 700px;
+        margin-top: 40px;
+    }
+
+    .footer {
+        display: block;
+    }
+}

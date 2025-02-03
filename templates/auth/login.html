@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Sign In - Epic Games{% endblock %}
+
+{% block content %}
+<h1>Sign in to your Epic Games Account</h1>
+<form action="/submit" method="POST">
+    <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+    <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+    </div>
+    <button type="submit" class="button">Sign In</button>
+</form>
+
+<div class="divider">or sign in with</div>
+<div class="social-buttons">
+    <button class="social-button" style="background-color: #027d00;" title="Sign in with Xbox Live">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.383 0 0 5.383 0 12s5.383 12 12 12 12-5.383 12-12S18.617 0 12 0z"/>
+        </svg>
+    </button>
+    <button class="social-button" style="background-color: #003791;" title="Sign in with PlayStation Network">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.383 0 0 5.383 0 12s5.383 12 12 12 12-5.383 12-12S18.617 0 12 0z"/>
+        </svg>
+    </button>
+    <button class="social-button" style="background-color: #e90000;" title="Sign in with Nintendo Account">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.383 0 0 5.383 0 12s5.383 12 12 12 12-5.383 12-12S18.617 0 12 0z"/>
+        </svg>
+    </button>
+    <button class="social-button" style="background-color: #145c8f;" title="Sign in with Steam">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.383 0 0 5.383 0 12s5.383 12 12 12 12-5.383 12-12S18.617 0 12 0z"/>
+        </svg>
+    </button>
+</div>
+<div style="text-align: center;">
+    <a href="#" class="link">Create an account</a>
+</div>
+{% endblock %} 

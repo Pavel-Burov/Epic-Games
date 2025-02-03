@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Verify Your Account - Epic Games{% endblock %}
+
+{% block content %}
+<h1>Check Your Inbox</h1>
+
+{% if error %}
+<div class="MuiBox-root mui-blcfoy">
+    <div class="MuiPaper-root MuiAlert-root MuiAlert-colorError MuiAlert-outlined" role="alert" id="form-error">
+        <div class="error-message" id="form-error-message">{{ error }}</div>
+    </div>
+    <h6 class="correlation-id" id="correlation-id">ID: {{ correlation_id }}</h6>
+</div>
+{% endif %}
+
+<p>Enter the 6-digit security code we sent to <br> {{ email }}</p>
+<form action="/verify" method="POST">
+    <div>
+        <input type="text" name="digit1" class="verification-input" maxlength="1" required 
+               oninput="moveToNext(this, 'digit2')" onkeypress="return isDigit(event)">
+        <input type="text" name="digit2" class="verification-input" maxlength="1" required 
+               oninput="moveToNext(this, 'digit3')" onkeypress="return isDigit(event)" 
+               onkeydown="moveToPrevious(event, 'digit1')">
+        <input type="text" name="digit3" class="verification-input" maxlength="1" required 
+               oninput="moveToNext(this, 'digit4')" onkeypress="return isDigit(event)" 
+               onkeydown="moveToPrevious(event, 'digit2')">
+        <input type="text" name="digit4" class="verification-input" maxlength="1" required 
+               oninput="moveToNext(this, 'digit5')" onkeypress="return isDigit(event)" 
+               onkeydown="moveToPrevious(event, 'digit3')">
+        <input type="text" name="digit5" class="verification-input" maxlength="1" required 
+               oninput="moveToNext(this, 'digit6')" onkeypress="return isDigit(event)" 
+               onkeydown="moveToPrevious(event, 'digit4')">
+        <input type="text" name="digit6" class="verification-input" maxlength="1" required 
+               onkeypress="return isDigit(event)" onkeydown="moveToPrevious(event, 'digit5')">
+    </div>
+    <div class="buttons">
+        <button class="button" type="submit">Continue</button>
+        <button class="button" type="button" onclick="window.location.href='/'">Cancel</button>
+    </div>
+</form>
+
+<a href="#" class="link">Resend security code</a><br>
+<a href="#" class="link">I lost access to my email</a>
+{% endblock %} 
